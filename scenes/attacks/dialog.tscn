@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dkfepwditarb4"]
+
+[ext_resource type="Script" uid="uid://dusm0xlc8wax4" path="res://scripts/dialog.gd" id="1_urfv2"]
+
+[node name="Dialog" type="Node2D" unique_id=964356749]
+texture_filter = 1
+script = ExtResource("1_urfv2")
+phrase = "}{ \\| |\"|"
+attack_timer = 5.0
+metadata/_custom_type_script = "uid://b2couuqtsn1t5"

@@ -1,5 +1,4 @@
 @tool
-## Мяч.
 class_name Ball
 extends CharacterBody2D
 

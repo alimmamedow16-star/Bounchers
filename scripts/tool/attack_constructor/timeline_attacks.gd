@@ -1,11 +1,14 @@
-@tool
 extends Node2D
-class_name Timeline_attacks
+## Управляет порядком действий [act].
+class_name Timeline_acts
 
+## Музыка играющая на сцене.
 @export var music : AudioStreamMP3 
 
-var attacks : Array[Attack] = []
-var current_attack : int = 0
+## Все действия в массиве.
+var acts : Array[Act] = []
+## Текущего id действия.
+var current_act : int = 0
 
 
 func _ready() -> void:
@@ -22,18 +25,20 @@ func _ready() -> void:
 		tween.tween_property(audio_player, "volume_db", -10.0, 1.5)
 	
 	for c in get_children():
-		if c is Attack: 
-			attacks.append(c)
+		if c is Act: 
+			acts.append(c)
 	
 			c.hide()
-	next_attack()
+	next_act()
 
-func next_attack():
-	if attacks.size() - 1 < current_attack: return
-	var attack = attacks[current_attack]
-	attack.start()
-	attack.show()
-	attack.start_warning()
-	print(current_attack)
+
+## Запускает следущее действие.
+func next_act():
+	if acts.size() - 1 < current_act: return
+	var act = acts[current_act]
+	act.start()
+	act.show()
+	if act.has_method("start_warning"): act.start_warning()
+	print(current_act)
 	
-	current_attack += 1
+	current_act += 1
