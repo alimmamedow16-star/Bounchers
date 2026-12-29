@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://c8xu5m2luti5s"]
+
+[ext_resource type="Script" uid="uid://b2couuqtsn1t5" path="res://scripts/tool/attack.gd" id="1_bavev"]
+[ext_resource type="Script" uid="uid://dy6k4s4c28hw7" path="res://scripts/tool/ball.gd" id="2_dpgrq"]
+[ext_resource type="Script" uid="uid://d3j4ecp2il7ad" path="res://scripts/warnings.gd" id="4_76wer"]
+[ext_resource type="PackedScene" uid="uid://bu1dotwy88qmg" path="res://scenes/arrow.tscn" id="5_5m0b2"]
+
+[node name="Battleship" type="Node2D" unique_id=2019451366]
+script = ExtResource("1_bavev")
+target_player = true
+metadata/_custom_type_script = "uid://b2couuqtsn1t5"
+
+[node name="Ball" type="CharacterBody2D" parent="." unique_id=1623445648]
+texture_filter = 1
+position = Vector2(0, 142)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_dpgrq")
+speed = 400.0
+metadata/_custom_type_script = "uid://dy6k4s4c28hw7"
+
+[node name="Ball2" type="CharacterBody2D" parent="." unique_id=1783520396]
+texture_filter = 1
+position = Vector2(-136, 0)
+rotation = 1.5707964
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_dpgrq")
+speed = 400.0
+metadata/_custom_type_script = "uid://dy6k4s4c28hw7"
+
+[node name="Ball3" type="CharacterBody2D" parent="." unique_id=27154658]
+texture_filter = 1
+position = Vector2(0, -134)
+rotation = 3.1415925
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_dpgrq")
+speed = 400.0
+metadata/_custom_type_script = "uid://dy6k4s4c28hw7"
+
+[node name="Ball4" type="CharacterBody2D" parent="." unique_id=1492006681]
+texture_filter = 1
+position = Vector2(136, 0)
+rotation = -1.5707964
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_dpgrq")
+speed = 400.0
+metadata/_custom_type_script = "uid://dy6k4s4c28hw7"
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=1279443819]
+gizmo_extents = 135.0
+
+[node name="Warnings" type="Node2D" parent="." unique_id=448391582]
+script = ExtResource("4_76wer")
+count_blink = 3
+
+[node name="Arrow" parent="Warnings" unique_id=1404823983 instance=ExtResource("5_5m0b2")]
+position = Vector2(-48, 0)
+
+[node name="Arrow2" parent="Warnings" unique_id=159822179 instance=ExtResource("5_5m0b2")]
+position = Vector2(48, 0)
+rotation = 3.1415927
+
+[node name="Arrow3" parent="Warnings" unique_id=2053151912 instance=ExtResource("5_5m0b2")]
+position = Vector2(0, -48)
+rotation = 1.5707964
+
+[node name="Arrow4" parent="Warnings" unique_id=78339465 instance=ExtResource("5_5m0b2")]
+position = Vector2(0, 48)
+rotation = -1.5707964

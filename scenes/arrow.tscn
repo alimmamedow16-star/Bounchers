@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bu1dotwy88qmg"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_3xd07"]
+size = Vector3(1.027, 0.759, 1)
+
+[sub_resource type="Gradient" id="Gradient_wyax8"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0.8, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_6fhyq"]
+gradient = SubResource("Gradient_wyax8")
+
+[sub_resource type="BoxMesh" id="BoxMesh_umosx"]
+
+[node name="Arrow" type="Node2D" unique_id=1404823983]
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=420573028]
+position = Vector2(-0.1619998, 0)
+scale = Vector2(23.68452, 4.0000005)
+mesh = SubResource("BoxMesh_3xd07")
+texture = SubResource("GradientTexture2D_6fhyq")
+
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="." unique_id=1375051178]
+position = Vector2(8.303, -2.5)
+rotation = 0.7853982
+scale = Vector2(11, 4.0000005)
+mesh = SubResource("BoxMesh_umosx")
+texture = SubResource("GradientTexture2D_6fhyq")
+
+[node name="MeshInstance2D3" type="MeshInstance2D" parent="." unique_id=222951339]
+position = Vector2(8.303, 2.5)
+rotation = -0.7853982
+scale = Vector2(11, 4.0000005)
+mesh = SubResource("BoxMesh_umosx")
+texture = SubResource("GradientTexture2D_6fhyq")

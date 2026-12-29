@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://clvx80p4s0iee"]
+
+[ext_resource type="Script" uid="uid://b2couuqtsn1t5" path="res://scripts/tool/attack.gd" id="1_7plf4"]
+[ext_resource type="Script" uid="uid://dy6k4s4c28hw7" path="res://scripts/tool/ball.gd" id="2_2fjjs"]
+[ext_resource type="Script" uid="uid://d3j4ecp2il7ad" path="res://scripts/warnings.gd" id="3_oaqei"]
+[ext_resource type="PackedScene" uid="uid://bu1dotwy88qmg" path="res://scenes/arrow.tscn" id="4_w60cd"]
+
+[node name="Wawe" type="Node2D" unique_id=1261437136]
+script = ExtResource("1_7plf4")
+metadata/_custom_type_script = "uid://b2couuqtsn1t5"
+
+[node name="Ball" type="CharacterBody2D" parent="." unique_id=1578672794]
+texture_filter = 1
+scale = Vector2(1.0000002, 1.0000002)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_2fjjs")
+speed = 200.0
+metadata/_custom_type_script = "uid://dy6k4s4c28hw7"
+
+[node name="Ball2" type="CharacterBody2D" parent="." unique_id=1948082238]
+texture_filter = 1
+position = Vector2(-14.000018, 12.000047)
+scale = Vector2(1.0000002, 1.0000002)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_2fjjs")
+speed = 120.0
+metadata/_custom_type_script = "uid://dy6k4s4c28hw7"
+
+[node name="Ball3" type="CharacterBody2D" parent="." unique_id=179565262]
+texture_filter = 1
+position = Vector2(-4.0000095, 35.00004)
+scale = Vector2(1.0000002, 1.0000002)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_2fjjs")
+speed = 150.0
+metadata/_custom_type_script = "uid://dy6k4s4c28hw7"
+
+[node name="Ball4" type="CharacterBody2D" parent="." unique_id=1742744034]
+texture_filter = 1
+position = Vector2(17.000046, 4.0000143)
+scale = Vector2(1.0000002, 1.0000002)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_2fjjs")
+speed = 150.0
+metadata/_custom_type_script = "uid://dy6k4s4c28hw7"
+
+[node name="Ball5" type="CharacterBody2D" parent="." unique_id=1746596681]
+texture_filter = 1
+position = Vector2(-9.999983, 53.00002)
+scale = Vector2(1.0000002, 1.0000002)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_2fjjs")
+speed = 200.0
+metadata/_custom_type_script = "uid://dy6k4s4c28hw7"
+
+[node name="Ball6" type="CharacterBody2D" parent="." unique_id=13188601]
+texture_filter = 1
+position = Vector2(10.000019, 52.000027)
+scale = Vector2(1.0000002, 1.0000002)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_2fjjs")
+speed = 120.0
+metadata/_custom_type_script = "uid://dy6k4s4c28hw7"
+
+[node name="Ball7" type="CharacterBody2D" parent="." unique_id=1675235834]
+texture_filter = 1
+position = Vector2(14.0000305, 27.000046)
+scale = Vector2(1.0000002, 1.0000002)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_2fjjs")
+speed = 200.0
+metadata/_custom_type_script = "uid://dy6k4s4c28hw7"
+
+[node name="Ball8" type="CharacterBody2D" parent="." unique_id=820680368]
+texture_filter = 1
+position = Vector2(-6.9999504, 77.999985)
+scale = Vector2(1.0000002, 1.0000002)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_2fjjs")
+speed = 120.0
+metadata/_custom_type_script = "uid://dy6k4s4c28hw7"
+
+[node name="Ball9" type="CharacterBody2D" parent="." unique_id=2020747332]
+texture_filter = 1
+position = Vector2(12.000011, 76.00014)
+scale = Vector2(1.0000002, 1.0000002)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_2fjjs")
+speed = 150.0
+metadata/_custom_type_script = "uid://dy6k4s4c28hw7"
+
+[node name="Warnings" type="Node2D" parent="." unique_id=1769384134]
+script = ExtResource("3_oaqei")
+count_blink = 4
+time_blink = 0.2
+metadata/_custom_type_script = "uid://d3j4ecp2il7ad"
+
+[node name="Arrow" parent="Warnings" unique_id=1404823983 instance=ExtResource("4_w60cd")]
+position = Vector2(0, -35)
+rotation = -1.5707964
+
+[node name="Arrow2" parent="Warnings" unique_id=2041329479 instance=ExtResource("4_w60cd")]
+position = Vector2(-18, -35)
+rotation = -1.5707964
+
+[node name="Arrow3" parent="Warnings" unique_id=1814603407 instance=ExtResource("4_w60cd")]
+position = Vector2(18, -35)
+rotation = -1.5707964

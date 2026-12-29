@@ -1,0 +1,577 @@
+[gd_scene format=3 uid="uid://bscjjbdnj4mgs"]
+
+[ext_resource type="Script" uid="uid://dhb4r32ovtgp7" path="res://scripts/menus/main.gd" id="1_xqga4"]
+[ext_resource type="Script" uid="uid://d2bwi2mmu18fl" path="res://scripts/points_label.gd" id="2_imvie"]
+[ext_resource type="Script" uid="uid://b4lbph5mtkfbh" path="res://scripts/self_hide.gd" id="2_ovrgc"]
+[ext_resource type="Texture2D" uid="uid://77gcafgpi815" path="res://assets/arrow_menu.png" id="3_2o76q"]
+[ext_resource type="Script" uid="uid://dxl02aq0dr3n3" path="res://scripts/menus/selest_level.gd" id="3_6bivr"]
+[ext_resource type="Texture2D" uid="uid://ct3ckyjjhla47" path="res://assets/title_screen_assets/logo.png" id="6_euy4r"]
+[ext_resource type="Texture2D" uid="uid://ciolhxns1qfhr" path="res://assets/main_menu_ui/endless_mode_button.png" id="7_euy4r"]
+[ext_resource type="Texture2D" uid="uid://c86iauwcp72iy" path="res://assets/main_menu_ui/arcade_mode_button.png" id="8_88kup"]
+[ext_resource type="Texture2D" uid="uid://ch2p43e4tj6p3" path="res://assets/main_menu_ui/level_select_button.png" id="8_bre17"]
+[ext_resource type="Texture2D" uid="uid://cpuydylvkwfvs" path="res://assets/main_menu_ui/options_button.png" id="9_88kup"]
+[ext_resource type="PackedScene" uid="uid://cofhyhbwfran6" path="res://scenes/menus/title.tscn" id="11_bre17"]
+
+[node name="Main_menu" type="Control" unique_id=162833410]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -21.0
+offset_top = -5.0
+offset_right = -21.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Main" type="Control" parent="." unique_id=1622018233]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xqga4")
+
+[node name="Points" type="Control" parent="Main" unique_id=1546892913]
+anchors_preset = 0
+offset_left = 54.0
+offset_top = -46.0
+offset_right = 134.0
+offset_bottom = -6.0
+
+[node name="Panel" type="Panel" parent="Main/Points" unique_id=1601413678]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Control" type="Control" parent="Main/Points" unique_id=518674400]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 4.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Main/Points/Control" unique_id=217364968]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Main/Points/Control/HBoxContainer" unique_id=1490577206]
+layout_mode = 2
+text = "Points: "
+
+[node name="Points_int" type="Label" parent="Main/Points/Control/HBoxContainer" unique_id=469094383]
+layout_mode = 2
+text = "0"
+script = ExtResource("2_imvie")
+
+[node name="Settings" type="Control" parent="Main" unique_id=98813029]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -513.0
+offset_top = 44.0
+offset_right = -278.0
+offset_bottom = -332.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_ovrgc")
+
+[node name="Panel" type="Control" parent="Main/Settings" unique_id=650105919]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="Main/Settings/Panel" unique_id=1133549356]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Buttons" type="Control" parent="Main/Settings" unique_id=81804944]
+layout_mode = 1
+anchor_left = 0.1
+anchor_top = 0.5
+anchor_right = 0.9
+anchor_bottom = 0.5
+offset_top = -122.0
+offset_bottom = 128.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Buttons" type="VBoxContainer" parent="Main/Settings/Buttons" unique_id=1689745886]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 24
+
+[node name="Label" type="Label" parent="Main/Settings/Buttons/Buttons" unique_id=1203672825]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 27
+text = "Settings"
+
+[node name="Difficulty_settings" type="Control" parent="Main" unique_id=88275335]
+visible = false
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -117.0
+offset_top = 359.0
+offset_right = 118.0
+offset_bottom = -17.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_ovrgc")
+
+[node name="Panel" type="Control" parent="Main/Difficulty_settings" unique_id=504682457]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="Main/Difficulty_settings/Panel" unique_id=713314344]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Buttons" type="Control" parent="Main/Difficulty_settings" unique_id=572497579]
+layout_mode = 1
+anchor_left = 0.1
+anchor_top = 0.5
+anchor_right = 0.9
+anchor_bottom = 0.5
+offset_top = -123.0
+offset_bottom = 128.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="Main/Difficulty_settings/Buttons" unique_id=2039647239]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Main/Difficulty_settings/Buttons/VBoxContainer2" unique_id=1565357154]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 27
+text = "Difficulty settings"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Main/Difficulty_settings/Buttons/VBoxContainer2" unique_id=24248943]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Difficulty_button" type="Button" parent="Main/Difficulty_settings/Buttons/VBoxContainer2/VBoxContainer" unique_id=1520471950]
+layout_mode = 2
+text = "Ordinary"
+
+[node name="Difficulty_button2" type="Button" parent="Main/Difficulty_settings/Buttons/VBoxContainer2/VBoxContainer" unique_id=2135919131]
+layout_mode = 2
+text = "Medium "
+
+[node name="Difficulty_button3" type="Button" parent="Main/Difficulty_settings/Buttons/VBoxContainer2/VBoxContainer" unique_id=1335160785]
+layout_mode = 2
+text = "High "
+
+[node name="Difficulty_button4" type="Button" parent="Main/Difficulty_settings/Buttons/VBoxContainer2/VBoxContainer" unique_id=1563065334]
+layout_mode = 2
+text = "Insane "
+
+[node name="Selest_level" type="Control" parent="Main" unique_id=1239177595]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -509.0
+offset_top = 46.0
+offset_right = -274.0
+offset_bottom = -330.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_6bivr")
+
+[node name="Panel" type="Control" parent="Main/Selest_level" unique_id=1050037799]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="Main/Selest_level/Panel" unique_id=1750661812]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Buttons" type="Control" parent="Main/Selest_level" unique_id=1719044729]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -60.5
+offset_right = 60.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Previous_level" type="TextureButton" parent="Main/Selest_level/Buttons" unique_id=1245574633]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -67.5
+offset_top = 97.0
+offset_right = -32.5
+offset_bottom = 132.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("3_2o76q")
+stretch_mode = 5
+
+[node name="Next_level" type="TextureButton" parent="Main/Selest_level/Buttons" unique_id=1649218813]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 32.5
+offset_top = 97.0
+offset_right = 67.5
+offset_bottom = 132.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("3_2o76q")
+stretch_mode = 5
+flip_h = true
+
+[node name="Start" type="Button" parent="Main/Selest_level/Buttons" unique_id=606918592]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -27.0
+offset_top = 99.0
+offset_right = 27.0
+offset_bottom = 130.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Selest"
+
+[node name="Control" type="Control" parent="Main/Selest_level" unique_id=218021504]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -80.0
+offset_bottom = 95.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Cards" type="Control" parent="Main/Selest_level/Control" unique_id=1679350707]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -60.5
+offset_right = 59.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="Control" parent="Main/Selest_level/Control/Cards" unique_id=802338307]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="Main/Selest_level/Control/Cards/Card" unique_id=1162884234]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Main/Selest_level/Control/Cards/Card" unique_id=2006729299]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -54.5
+offset_right = 50.0
+offset_bottom = 76.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Main/Selest_level/Control/Cards/Card" unique_id=282939702]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 26.0
+grow_horizontal = 2
+text = "Level 1"
+
+[node name="Card2" type="Control" parent="Main/Selest_level/Control/Cards" unique_id=1285901487]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="Main/Selest_level/Control/Cards/Card2" unique_id=306062307]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Main/Selest_level/Control/Cards/Card2" unique_id=1326756588]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -54.5
+offset_right = 50.0
+offset_bottom = 76.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Main/Selest_level/Control/Cards/Card2" unique_id=1506313955]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 26.0
+grow_horizontal = 2
+text = "Level 2"
+
+[node name="Card3" type="Control" parent="Main/Selest_level/Control/Cards" unique_id=1578592539]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="Main/Selest_level/Control/Cards/Card3" unique_id=1652570540]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Main/Selest_level/Control/Cards/Card3" unique_id=499170362]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -54.5
+offset_right = 50.0
+offset_bottom = 76.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Main/Selest_level/Control/Cards/Card3" unique_id=468611080]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 26.0
+grow_horizontal = 2
+text = "Level 3"
+
+[node name="Card4" type="Control" parent="Main/Selest_level/Control/Cards" unique_id=1573161140]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="Main/Selest_level/Control/Cards/Card4" unique_id=1930449285]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Main/Selest_level/Control/Cards/Card4" unique_id=503932415]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -54.5
+offset_right = 50.0
+offset_bottom = 76.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Main/Selest_level/Control/Cards/Card4" unique_id=1909685885]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 26.0
+grow_horizontal = 2
+text = "Level 4"
+
+[node name="Label" type="Label" parent="Main/Selest_level" unique_id=1766625550]
+layout_mode = 0
+offset_left = 76.5
+offset_top = 8.0
+offset_right = 157.5
+offset_bottom = 45.0
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 27
+text = "Levels"
+
+[node name="Main" type="Control" parent="Main" unique_id=1048039855]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -320.0
+offset_top = -250.0
+offset_right = 363.0
+offset_bottom = 209.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="Main/Main" unique_id=939625143]
+layout_mode = 0
+offset_left = 156.94916
+offset_top = -64.0
+offset_right = 481.35593
+offset_bottom = 68.0
+texture = ExtResource("6_euy4r")
+
+[node name="Buttons" type="Control" parent="Main/Main" unique_id=1195300981]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BoxContainer" type="GridContainer" parent="Main/Main/Buttons" unique_id=495523908]
+layout_mode = 1
+offset_left = 128.0
+offset_top = 93.0
+offset_right = 330.0
+offset_bottom = 218.0
+scale = Vector2(2, 2)
+theme_override_constants/h_separation = -12
+theme_override_constants/v_separation = 12
+columns = 2
+
+[node name="Level selest" type="TextureButton" parent="Main/Main/Buttons/BoxContainer" unique_id=1787620384]
+layout_mode = 2
+texture_normal = ExtResource("8_bre17")
+
+[node name="Arcade" type="TextureButton" parent="Main/Main/Buttons/BoxContainer" unique_id=1262139175]
+layout_mode = 2
+texture_normal = ExtResource("8_88kup")
+
+[node name="Options" type="TextureButton" parent="Main/Main/Buttons/BoxContainer" unique_id=1064235337]
+layout_mode = 2
+texture_normal = ExtResource("9_88kup")
+
+[node name="Quit" type="TextureButton" parent="Main/Main/Buttons/BoxContainer" unique_id=1339306356]
+layout_mode = 2
+texture_normal = ExtResource("7_euy4r")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=411824691]
+position = Vector2(337, 298)
+limit_left = 0
+limit_top = 0
+limit_right = 1152
+limit_bottom = 648
+
+[node name="Title" parent="." unique_id=265824525 instance=ExtResource("11_bre17")]
+visible = false
+layout_mode = 1
+
+[connection signal="pressed" from="Main/Difficulty_settings/Buttons/VBoxContainer2/VBoxContainer/Difficulty_button" to="Main" method="_on_difficulty_button_pressed"]
+[connection signal="pressed" from="Main/Difficulty_settings/Buttons/VBoxContainer2/VBoxContainer/Difficulty_button2" to="Main" method="_on_difficulty_button_2_pressed"]
+[connection signal="pressed" from="Main/Difficulty_settings/Buttons/VBoxContainer2/VBoxContainer/Difficulty_button3" to="Main" method="_on_difficulty_button_3_pressed"]
+[connection signal="pressed" from="Main/Difficulty_settings/Buttons/VBoxContainer2/VBoxContainer/Difficulty_button4" to="Main" method="_on_difficulty_button_4_pressed"]
+[connection signal="pressed" from="Main/Selest_level/Buttons/Previous_level" to="Main/Selest_level" method="_on_previous_level_pressed"]
+[connection signal="pressed" from="Main/Selest_level/Buttons/Next_level" to="Main/Selest_level" method="_on_next_level_pressed"]
+[connection signal="pressed" from="Main/Selest_level/Buttons/Start" to="Main/Selest_level" method="_on_start_pressed"]
+[connection signal="pressed" from="Main/Main/Buttons/BoxContainer/Level selest" to="Main" method="_on_level_selest_pressed"]
+[connection signal="pressed" from="Main/Main/Buttons/BoxContainer/Arcade" to="Main" method="_on_arcade_pressed"]
+[connection signal="pressed" from="Main/Main/Buttons/BoxContainer/Options" to="Main" method="_on_options_pressed"]
+[connection signal="pressed" from="Main/Main/Buttons/BoxContainer/Quit" to="Main" method="_on_quit_pressed"]

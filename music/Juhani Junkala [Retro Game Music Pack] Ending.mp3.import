@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cbsw7lccrk1t8"
+path="res://.godot/imported/Juhani Junkala [Retro Game Music Pack] Ending.mp3-2daea3d3a1e027ff317075a512e324f5.mp3str"
+
+[deps]
+
+source_file="res://music/Juhani Junkala [Retro Game Music Pack] Ending.mp3"
+dest_files=["res://.godot/imported/Juhani Junkala [Retro Game Music Pack] Ending.mp3-2daea3d3a1e027ff317075a512e324f5.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

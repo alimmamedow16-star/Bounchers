@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://c1msby5o78wmp"]
+
+[ext_resource type="Texture2D" uid="uid://cb6nyseex8juj" path="res://assets/arene/Arena1_Finished_ver1.png" id="1_dga24"]
+[ext_resource type="Script" uid="uid://bj8exynxamh21" path="res://scripts/tool/attack_constructor/timeline_attacks.gd" id="2_6iamk"]
+[ext_resource type="Texture2D" uid="uid://clwcn7q460w6m" path="res://assets/arene/BlackVignette.png" id="2_qxy0u"]
+[ext_resource type="PackedScene" uid="uid://c8xu5m2luti5s" path="res://scenes/attacks/battleship.tscn" id="3_nsrm0"]
+[ext_resource type="AudioStream" uid="uid://d0oswxthc7p5a" path="res://music/Juhani Junkala [Retro Game Music Pack] Level 1.mp3" id="3_x42e6"]
+[ext_resource type="PackedScene" uid="uid://dd23056286hfv" path="res://scenes/attacks/wait.tscn" id="4_6761a"]
+[ext_resource type="PackedScene" uid="uid://clvx80p4s0iee" path="res://scenes/attacks/wawe.tscn" id="6_oc4kc"]
+[ext_resource type="PackedScene" uid="uid://bvk5po5ty6m4f" path="res://scenes/attacks/shot.tscn" id="7_s8va5"]
+[ext_resource type="PackedScene" uid="uid://dqoqkjs7n82lf" path="res://scenes/player.tscn" id="8_s8va5"]
+
+[node name="Level1" type="Node2D" unique_id=1137271079]
+texture_filter = 1
+
+[node name="ArenaPlaceholder" type="Sprite2D" parent="." unique_id=2002186141]
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("1_dga24")
+
+[node name="Sprite2D" type="Sprite2D" parent="ArenaPlaceholder" unique_id=68723062]
+texture = ExtResource("2_qxy0u")
+
+[node name="Timeline_attacks" type="Node2D" parent="." unique_id=1372990440]
+script = ExtResource("2_6iamk")
+music = ExtResource("3_x42e6")
+metadata/_custom_type_script = "uid://bj8exynxamh21"
+
+[node name="Wait" parent="Timeline_attacks" unique_id=964356749 instance=ExtResource("4_6761a")]
+visible = false
+attack_timer = 2.0
+
+[node name="Battleship" parent="Timeline_attacks" unique_id=2019451366 instance=ExtResource("3_nsrm0")]
+visible = false
+position = Vector2(-30, 32)
+attack_timer = 1.2
+
+[node name="Battleship2" parent="Timeline_attacks" unique_id=2123791806 instance=ExtResource("3_nsrm0")]
+visible = false
+position = Vector2(31, -29)
+attack_timer = 0.0
+
+[node name="Wawe" parent="Timeline_attacks" unique_id=1261437136 instance=ExtResource("6_oc4kc")]
+visible = false
+position = Vector2(-33, 107)
+
+[node name="Wawe2" parent="Timeline_attacks" unique_id=699160256 instance=ExtResource("6_oc4kc")]
+visible = false
+position = Vector2(35, -107)
+rotation = 3.1415927
+
+[node name="Shot" parent="Timeline_attacks" unique_id=1877025004 instance=ExtResource("7_s8va5")]
+visible = false
+position = Vector2(106, 42)
+rotation = -1.5707964
+
+[node name="Shot2" parent="Timeline_attacks" unique_id=1716817477 instance=ExtResource("7_s8va5")]
+visible = false
+position = Vector2(106, 7)
+rotation = -1.5707964
+
+[node name="Shot3" parent="Timeline_attacks" unique_id=909039775 instance=ExtResource("7_s8va5")]
+visible = false
+position = Vector2(106, -21)
+rotation = -1.5707964
+
+[node name="Shot4" parent="Timeline_attacks" unique_id=2099526687 instance=ExtResource("7_s8va5")]
+visible = false
+position = Vector2(-7, -103)
+rotation = -3.1415927
+
+[node name="Player" parent="." unique_id=1700702018 instance=ExtResource("8_s8va5")]
+position = Vector2(-39, 24)

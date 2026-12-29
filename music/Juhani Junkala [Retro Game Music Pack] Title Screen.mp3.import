@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c41p8pk6fhxu7"
+path="res://.godot/imported/Juhani Junkala [Retro Game Music Pack] Title Screen.mp3-3cc078c1afe37ac3ba5e2557422da11a.mp3str"
+
+[deps]
+
+source_file="res://music/Juhani Junkala [Retro Game Music Pack] Title Screen.mp3"
+dest_files=["res://.godot/imported/Juhani Junkala [Retro Game Music Pack] Title Screen.mp3-3cc078c1afe37ac3ba5e2557422da11a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

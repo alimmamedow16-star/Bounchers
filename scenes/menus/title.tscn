@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://cofhyhbwfran6"]
+
+[ext_resource type="Texture2D" uid="uid://752f2nv6vmvq" path="res://assets/title_screen_assets/title_screen_ball3.png" id="1_3q1jb"]
+[ext_resource type="Script" uid="uid://ddg6iw2vjste3" path="res://scripts/menus/title.gd" id="1_8sw12"]
+[ext_resource type="Texture2D" uid="uid://dp23nhi7chw08" path="res://assets/title_screen_assets/title_screen_ball4.png" id="2_8sw12"]
+[ext_resource type="Texture2D" uid="uid://djat5rhwjn3vv" path="res://assets/title_screen_assets/title_screen_ball1.png" id="3_yjpe6"]
+[ext_resource type="Texture2D" uid="uid://d1q2851w1quuk" path="res://assets/title_screen_assets/title_screen_ball2.png" id="4_3i8nk"]
+[ext_resource type="Texture2D" uid="uid://ct3ckyjjhla47" path="res://assets/title_screen_assets/logo.png" id="5_6ux8d"]
+[ext_resource type="Texture2D" uid="uid://dmay0c83ni8so" path="res://assets/title_screen_assets/press_anything_to_start.png" id="6_bo6v3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3xd07"]
+bg_color = Color(1, 0.6665, 0.31, 1)
+
+[node name="Title" type="Control" unique_id=265824525]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 21.0
+offset_top = 5.0
+offset_right = 21.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8sw12")
+
+[node name="Panel" type="Panel" parent="." unique_id=400996678]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_3xd07")
+
+[node name="red_ball2" type="TextureRect" parent="." unique_id=879795766]
+layout_mode = 0
+offset_left = 390.0
+offset_top = 126.0
+offset_right = 430.0
+offset_bottom = 166.0
+scale = Vector2(2.35, 2.35)
+texture = ExtResource("1_3q1jb")
+
+[node name="white_ball" type="TextureRect" parent="." unique_id=1506292293]
+layout_mode = 0
+offset_left = 320.0
+offset_top = 159.00002
+offset_right = 362.0
+offset_bottom = 199.00002
+scale = Vector2(3.355, 3.355)
+texture = ExtResource("2_8sw12")
+
+[node name="white_ball2" type="TextureRect" parent="." unique_id=840211521]
+layout_mode = 0
+offset_left = 685.99994
+offset_top = 134.0
+offset_right = 725.99994
+offset_bottom = 174.0
+scale = Vector2(2.35, 2.35)
+texture = ExtResource("3_yjpe6")
+
+[node name="red_ball" type="TextureRect" parent="." unique_id=1222238987]
+layout_mode = 0
+offset_left = 734.0
+offset_top = 190.0
+offset_right = 774.0
+offset_bottom = 230.0
+scale = Vector2(2.35, 2.35)
+texture = ExtResource("4_3i8nk")
+
+[node name="name_game" type="TextureRect" parent="." unique_id=890139826]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -243.0
+offset_top = 146.0
+offset_right = 213.0
+offset_bottom = 331.54483
+grow_horizontal = 2
+texture = ExtResource("5_6ux8d")
+
+[node name="Press" type="TextureRect" parent="." unique_id=1617614650]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -295.99997
+offset_top = -259.99997
+offset_right = -152.99997
+offset_bottom = -219.99997
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(4.245, 4.245)
+texture = ExtResource("6_bo6v3")

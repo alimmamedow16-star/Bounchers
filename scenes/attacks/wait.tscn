@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dd23056286hfv"]
+
+[ext_resource type="Script" uid="uid://b2couuqtsn1t5" path="res://scripts/tool/attack.gd" id="1_3sk7i"]
+[ext_resource type="Script" uid="uid://dy6k4s4c28hw7" path="res://scripts/tool/ball.gd" id="2_0bfoc"]
+
+[node name="Wait" type="Node2D" unique_id=964356749]
+script = ExtResource("1_3sk7i")
+attack_timer = 5.0
+metadata/_custom_type_script = "uid://b2couuqtsn1t5"
+
+[node name="Ball" type="CharacterBody2D" parent="." unique_id=1983251796]
+texture_filter = 1
+scale = Vector2(1e-05, 1e-05)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("2_0bfoc")
+speed = 0.0
+metadata/_custom_type_script = "uid://dy6k4s4c28hw7"
